@@ -15,9 +15,9 @@
   <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Android/android2.svg" alt="Android">&nbsp;&nbsp;
   <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/AndroidStudio/androidstudio2.svg" alt="Android Studio">&nbsp;&nbsp;
   <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Kotlin/kotlin2.svg" alt="Kotlin">&nbsp;&nbsp;
-  <a href="https://github.com/Mazen-73/Linky/stargazers">
-    <img src="https://m3-markdown-badges.vercel.app/stars/4/1/Mazen-73/Linky" alt="GitHub Stars">
-  </a>
+<a href="https://github.com/Mazen-73/Linky/stargazers">
+  <img src="https://m3-markdown-badges.vercel.app/stars/1/1/Mazen-73/Linky" alt="GitHub Stars">
+</a>
 </p>
 
 <p align="center">
