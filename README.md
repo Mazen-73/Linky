@@ -48,7 +48,7 @@ Please download only content that you own or have permission to save, and follow
 
 | Home | Downloads | Settings | Share to Linky |
 | :---: | :---: | :---: | :---: |
-| <img src="images/1.png" width="200" alt="Home screen"> | <img src="images/2.png" width="200" alt="Downloads screen"> | <img src="images/3.png" width="200" alt="Settings screen"> | <img src="images/4.png" width="200" alt="Sharing a video to Linky in three steps"> |
+| <img src="images/1.jpeg" width="200" alt="Home screen"> | <img src="images/2.jpeg" width="200" alt="Downloads screen"> | <img src="images/3.jpeg" width="200" alt="Settings screen"> | <img src="images/4.jpeg" width="200" alt="Sharing a video to Linky in three steps"> |
 
 <img src="images/header_tech.png" alt="Technical Overview" height="56">
 
