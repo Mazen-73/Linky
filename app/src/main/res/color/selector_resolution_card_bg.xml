@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Video card = surfaceContainerLow. Unselected rows jump to surfaceContainerHighest
+     (3 tonal steps apart) so they clearly separate from the card; selected = primaryContainer. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/primaryContainer" android:state_checked="true" />
+    <item android:color="@color/surfaceContainerHighest" />
+</selector>

@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">لينكي</string>
+    <string name="version">1.0.0</string>
+    <string name="ver">إصدار 1.0.0</string>
+    <string name="a">تطوير</string>
+    <string name="b">مازن</string>
+    <string name="thank">شكرًا إنك بتستخدم لينكي!</string>
+    <string name="unknown">مش معروف</string>
+    <string name="download_channel_name">التنزيلات</string>
+    <string name="download_channel_desc">بيعرض وصل لفين في التحميل</string>
+    <string name="downloading_notif_title">بيحمل دلوقتي…</string>
+    <string name="download_done_notif_title">التحميل خلص!</string>
+    <string name="download_done_notif_text">دوس عشان تفتح لينكي</string>
+    <string name="download_failed_notif_title">التحميل ما كملش</string>
+    <string name="download_failed_notif_text">دوس عشان تحاول تاني</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_downloads">التنزيلات</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="processing_file">بنجهز الملف %1$d%%</string>
+    <string name="home_subtitle">حط اللينك تحت ونزّل الفيديو أو الصوت بس</string>
+    <string name="link_hint">حط لينك الفيديو هنا</string>
+    <string name="btn_paste">حط اللينك</string>
+    <string name="btn_fetch">هات الفيديو</string>
+    <string name="fetching">بنجيب بيانات الفيديو…</string>
+    <string name="empty_clipboard">مفيش حاجة منسوخة</string>
+    <string name="invalid_link">اكتب لينك صح</string>
+    <string name="fetch_failed">معرفناش نجيب اللينك ده، اتأكد منه وجرب تاني</string>
+    <string name="fetch_failed_detailed">معرفناش نجيب الفيديو، اتأكد من النت واللينك</string>
+    <string name="select_quality_first">اختار الجودة الأول</string>
+    <string name="clipboard_empty_error">مفيش لينك منسوخ عندك</string>
+    <string name="error_empty_link">حط اللينك الأول</string>
+    <string name="error_invalid_link">اللينك ده مش مظبوط</string>
+    <string name="error_unsupported_platform">الموقع ده مش مدعوم دلوقتي</string>
+    <string name="error_private_or_unavailable">الفيديو ده خاص أو مش متاح للتحميل</string>
+    <string name="error_no_internet">مفيش اتصال بالنت</string>
+    <string name="error_timeout">النت بطيء، جرب تاني</string>
+    <string name="tab_mp4">MP4 (فيديو)</string>
+    <string name="tab_mp3">MP3 (صوت بس)</string>
+    <string name="choose_resolution">اختار الجودة</string>
+    <string name="size_unknown">الحجم مش معروف</string>
+    <string name="resolution_placeholder">%1$sp</string>
+
+    <string name="btn_download">تحميل</string>
+    <string name="downloading">بيحمل… %d%%</string>
+    <string name="download_done">اتحفظ في التنزيلات</string>
+    <string name="download_failed">التحميل فشل</string>
+    <string name="download_or_save_error">حصلت مشكلة في التحميل أو الحفظ</string>
+    <string name="save_to_public_storage_failed">معرفناش نحفظ الملف على الموبايل</string>
+
+    <string name="engine_not_ready">ثواني… المحرك بيجهز لأول مرة</string>
+    <string name="engine_ready">محرك التحميل جاهز!</string>
+    <string name="engine_init_failed">المحرك معرفش يشتغل: %1$s</string>
+    <string name="engine_general_error">مشكلة في المحرك: %1$s</string>
+
+    <string name="fetching_step_1">بنتأكد إن اللينك أمان…</string>
+    <string name="fetching_step_2">بنتصل بسيرفرات الفيديو…</string>
+    <string name="fetching_step_3">بنجهز الجودات المتاحة والصوت…</string>
+    <string name="fetching_step_4">خلاص قربنا… بنجهز اختيارات التحميل</string>
+    <string name="fetching_step_slow_network">النت شكله بطيء، ممكن ناخد وقت أطول شوية بس لسه بنحاول…</string>
+    <string name="fetching_please_wait">استنى ثواني…</string>
+
+    <string name="downloads_empty_title">مفيش تنزيلات لسه</string>
+    <string name="downloads_empty_subtitle">الملفات اللي هتنزلها هتظهر هنا</string>
+    <string name="open_with">افتح بـ</string>
+    <string name="cant_open_file">مفيش تطبيق عندك يفتح الملف ده</string>
+    <string name="file_not_found">الملف مش موجود!</string>
+    <string name="action_title_options">خيارات الملف</string>
+    <string name="action_rename">غيّر الاسم</string>
+    <string name="action_delete">امسح</string>
+
+    <string name="rename">تغيير الاسم</string>
+    <string name="rename_file">تغيير اسم الملف</string>
+    <string name="dialog_rename_title">تغيير اسم الملف</string>
+    <string name="dialog_rename_hint">اكتب الاسم الجديد</string>
+    <string name="toast_rename_success">الاسم اتغير بنجاح</string>
+    <string name="toast_rename_failed">معرفناش نغير الاسم</string>
+    <string name="rename_success">الاسم اتغير بنجاح</string>
+    <string name="rename_failed">معرفناش نغير الاسم</string>
+
+    <string name="delete">مسح</string>
+    <string name="delete_file">مسح الملف</string>
+    <string name="dialog_delete_title">مسح الملف</string>
+    <string name="dialog_delete_message">متأكد إنك عايز تمسح ملف \"%1$s\" خالص؟</string>
+    <string name="delete_confirm_msg">متأكد إنك عايز تمسح ملف \"%1$s\" خالص؟</string>
+    <string name="toast_delete_success">الملف اتمسح خلاص</string>
+    <string name="toast_delete_failed">معرفناش نمسح الملف</string>
+    <string name="delete_success">الملف اتمسح خلاص</string>
+    <string name="delete_failed">معرفناش نمسح الملف</string>
+
+    <string name="dialog_save">حفظ</string>
+    <string name="dialog_cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="btn_ok">تمام</string>
+    <string name="all">الكل</string>
+
+    <string name="settings">الإعدادات</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_coming_soon">الإعدادات — قريب</string>
+
+    <string name="app_language">لغة التطبيق</string>
+    <string name="app_language_desk">عربي أو إنجليزي</string>
+    <string name="lang_title">اللغة</string>
+    <string name="lang_system">زي النظام (تلقائي)</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">English</string>
+
+    <string name="theme_title">المظهر</string>
+    <string name="theme_desc">فاتح، غامق، أو تلقائي</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">غامق</string>
+    <string name="theme_system">زي النظام (تلقائي)</string>
+    <string name="theme_toast_success">المظهر بقى: %s</string>
+
+    <string name="edit_name_desc">دوس هنا عشان تعدل اسمك</string>
+    <string name="hint_memo">اكتب وصف (اختياري)</string>
+    <string name="all_transactions">كل العمليات</string>
+    <string name="reset">مسح البيانات</string>
+    <string name="reset_desc">متأكد؟ هتمسح كل حاجة ومش هتعرف ترجعها تاني.</string>
+    <string name="reset_dialog_title">مسح البيانات</string>
+    <string name="reset_dialog_message">متأكد إنك عايز تمسح كل السجلات والملفات؟ مش هتعرف ترجعهم تاني لو مسحتهم.</string>
+    <string name="reset_confirm">امسح كل حاجة</string>
+    <string name="reset_cancel">إلغاء</string>
+    <string name="reset_success">كل البيانات اتمسحت خلاص</string>
+    <string name="description1">فيديوهاتك معاك في أي وقت!</string>
+    <string name="description2">لينكي أسهل طريقة تحفظ بيها فيديوهات يوتيوب. حط اللينك، دوس تحميل، والفيديو هيبقى على موبايلك تتفرج عليه وقت ما تحب، حتى من غير نت. سريع وخفيف، وبتصميم Material 3 Expressive شيك ونضيف.</string>
+
+    <string name="feedback_title">كلمنا</string>
+    <string name="feedback_desc">قولنا لو فيه مشكلة أو عندك فكرة حلوة</string>
+    <string name="feedback_hint">اكتب رسالتك هنا...</string>
+    <string name="feedback_empty_error">اكتب الرسالة الأول عشان نساعدك</string>
+    <string name="feedback_btn_send">ابعت إيميل</string>
+    <string name="feedback_email_subject">تطبيق لينكي - تقرير من مستخدم</string>
+    <string name="feedback_default_user">مستخدم</string>
+    <string name="feedback_app_version_unknown">مش معروف</string>
+    <string name="feedback_no_email_app">مفيش تطبيق إيميل على موبايلك</string>
+    <string name="tip">اكتب رسالتك أو اقتراحك هنا...</string>
+    <string name="err">اكتب الرسالة الأول.</string>
+    <string name="report">تطبيق لينكي - شكوى من مستخدم</string>
+
+    <string name="about_title">عن التطبيق</string>
+    <string name="about_desc">معلومات النسخة ومين اللي عمله</string>
+    <string name="share_title">مشاركة التطبيق</string>
+    <string name="share_desc">ابعت لينكي لصحابك</string>
+    <string name="share_subject">تطبيق لينكي</string>
+    <string name="share_error">حصلت مشكلة في المشاركة</string>
+    <string name="share_messageset">أهلًا!\nجرب تطبيق لينكي، بينزل الفيديوهات والصوت وتصميمه شيك ومريح.\nحمله من هنا:\n%1$s</string>
+    <string name="share_message"><![CDATA[
+السلام عليكم،
+أرشح لك تطبيق "لينكي" 🔗، تطبيق رائع ومميز بتصميم مريح للعين.
+
+اضغط على اللينك ده للتحميل المباشر فوراً (APK):
+%1$s
+
+💡 لو مش عارف إزاي تثبته، اتبع الخطوات البسيطة دي:
+1️⃣ اضغط على اللينك فوق، واستنى التحميل يخلص.
+2️⃣ افتح الملف اللي نزل، ولو ظهرتلك رسالة "التثبيت من مصادر غير معروفة"، ادخل الإعدادات ووافق عليها.
+3️⃣ اضغط "تثبيت" أو "Install" واستمتع بالتطبيق!
+
+"الدال على الخير كفاعله" ✨
+    ]]></string>
+
+    <string name="update_title">التحديثات</string>
+    <string name="update_desc">دور على نسخة جديدة</string>
+    <string name="initial_status">دوس على زرار البحث عن تحديثات</string>
+    <string name="check_for_updates">دور على تحديثات</string>
+    <string name="update_now">حدّث دلوقتي</string>
+    <string name="searching">بيدور...</string>
+    <string name="new_update_found">لقينا تحديث جديد!</string>
+    <string name="no_update">إنت بتستخدم أحدث نسخة خلاص!</string>
+    <string name="failed_connection">معرفناش نتصل بالنت</string>
+    <string name="failed_download">التحميل فشل</string>
+    <string name="downloading_update">بيحمل...</string>
+    <string name="download_progress_format">حمّل %1$.1f من %2$.1f ميجا</string>
+    <string name="download_speed_format">السرعة: %1$.1f ك.ب/ث - فاضل: %2$.0f ثانية</string>
+    <string name="status_download_complete">التحميل خلص!</string>
+    <string name="error_corrupted_file">الملف بايظ</string>
+    <string name="toast_background_download">التحديث بيحمل في الخلفية.. متقفلش التطبيق.</string>
+
+    <string name="dialog_warning_title">تنبيه</string>
+    <string name="dialog_warning_message">التحديث بيحمل دلوقتي. لو خرجت، التحميل هيقف. متأكد إنك عايز تخرج؟</string>
+    <string name="btn_exit">خروج</string>
+    <string name="btn_continue">كمل</string>
+    <string name="dialog_error_storage_title">المساحة مش كفاية</string>
+    <string name="dialog_error_storage_message">فضّي مساحة شوية (على الأقل 50 ميجابايت) عشان تحديث التطبيق ينزل.</string>
+    <string name="dialog_error_battery_title">البطارية ضعيفة</string>
+    <string name="dialog_error_battery_message">حط الموبايل في الشاحن عشان التحديث يكمل وميقفش.</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="send">ابعت بالإيميل</string>
+    <integer name="arrow_rotation">0</integer>
+    <integer name="arrow_rotationb">180</integer>
+    <string name="label_installed">المثبت</string>
+    <string name="label_current">الحالي</string>
+    <string name="label_latest">الأحدث</string>
+    <string name="label_fetching">بيجيب البيانات...</string>
+    <string name="label_up_to_date">أحدث نسخة</string>
+    <string name="label_size">الحجم</string>
+    <string name="label_available">متاح</string>
+    <string name="mb">ميجابايت</string>
+
+    <!-- Status Messages -->
+    <string name="status_initial">دوس على الزرار تحت عشان تشوف التحديثات الجديدة</string>
+    <string name="status_loading">بيتأكد من وجود تحديثات، ثواني كده…</string>
+    <string name="status_update_available">فيه تحديث جديد! حدّث دلوقتي واستمتع بأحدث المميزات.</string>
+    <string name="status_up_to_date">معاك أحدث نسخة وكله تمام.</string>
+    <string name="status_download_failed">حصلت مشكلة وإحنا بندور على تحديثات، جرب تاني.</string>
+    <string name="status_downloading_progress">بنحدّث من إصدار %1$s لإصدار %2$s…</string>
+    <string name="status_download_success">التحميل خلص! بيجهز للتثبيت دلوقتي…</string>
+
+    <!-- Buttons -->
+    <string name="btn_check_for_updates">البحث عن تحديثات</string>
+    <string name="btn_download_update">تحميل التحديث</string>
+
+    <!-- Download Progress Details -->
+    <string name="download_progress_details">حمّل %1$s ميجا من %2$s ميجا\nالسرعة: %3$s ك.ب/ث - فاضل: %4$s ثانية</string>
+    <string name="error_cant_open_link">مش قادر أفتح الرابط ده</string>
+
+    <!-- Toast Message -->
+    <string name="toast_background_download_warning">التحديث شغال في الخلفية، متقفلش التطبيق خالص عشان ميبوظش.</string>
+
+    <!-- Error/Validation Strings -->
+    <string name="error_download_failed_details">اتأكد إن النت شغال كويس وجرب تاني.</string>
+    <string name="error_connection_lost_title">النت فصل</string>
+    <string name="error_connection_lost_details">النت فصل وإنت بتحمل، شغله وجرب تاني.</string>
+    <string name="error_file_corrupted">الملف ده شكله بايظ.</string>
+
+    <string name="error_no_space_title">مساحة الموبايل مليانة</string>
+    <string name="error_no_space_message">فضّي شوية مساحة (حوالي 50 ميجا) عشان ينزل التحديث الجديد.</string>
+
+    <string name="error_low_battery_title">البطارية قربت تخلص</string>
+    <string name="error_low_battery_message">حط الموبايل على الشاحن عشان التحديث ينزل من غير ما يقطع.</string>
+
+    <!-- Dialog Strings -->
+    <string name="dialog_ok">تمام</string>
+
+    <string name="dialog_exit_title">إلغاء التحميل</string>
+    <string name="dialog_exit_message">لو خرجت دلوقتي التحميل هيقف خالص.. متأكد إنك عايز تخرج؟</string>
+    <string name="dialog_exit_positive">هخرج</string>
+    <string name="dialog_exit_negative">هستنى</string>
+
+    <string name="dialog_data_warning_title">تنبيه بخصوص الباقة</string>
+    <string name="dialog_data_warning_message">إنت شغال على باقة الموبايل، والملف ده هيسحب منها. تكمل تحميل؟</string>
+    <string name="dialog_data_warning_positive">كمل عادي</string>
+    <string name="dialog_data_warning_negative">بلاش دلوقتي</string>
+    <string name="no_internet_error">مفيش نت، مش عارفين نجيب بيانات الفيديو.</string>
+    <string name="no_internet_warning">شغل النت عشان تفتح اللينكات.</string>
+    <string name="internet_restored">النت رجع تاني!</string>
+    <string name="dialog_no_internet_title">مفيش اتصال بالنت</string>
+    <string name="dialog_no_internet_message">الصفحة الرئيسية محتاجة نت. ادخل على التنزيلات واتفرج على فيديوهاتك من غير نت.</string>
+    <string name="go_to_downloads">روح للتنزيلات</string>
+    <string name="youtube_only_error">لينكات يوتيوب بس هي اللي شغالة!</string>
+    <string name="went_offline_message">النت فصل! التحميل وقف وهيكمل أول ما الشبكة ترجع.</string>
+    <string name="back_online_message">النت رجع! جرب تجيب اللينك تاني.</string>
+    <string name="went_offline_loading_text">النت فصل! هنكمل أول ما يرجع…</string>
+    <string name="fetching_went_offline">إنت أوفلاين! هنكمل أول ما النت يرجع…</string>
+    <string name="fetching_resuming_waiting">بنوصل بالنت تاني… ثواني</string>
+    <string name="dialog_mobile_data_title">تحذير باقة الموبايل</string>
+    <string name="dialog_mobile_data_message">إنت حولت على باقة الموبايل. تكمل تحميل منها؟</string>
+    <string name="continue_download">كمل</string>
+    <string name="cancel_download">إلغاء</string>
+
+    <string name="dialog_no_space_title">المساحة مش كفاية</string>
+    <string name="dialog_no_space_message">مفيش مساحة تكفي التحميل ده. فضّي شوية مساحة وجرب تاني.</string>
+    <string name="share_via">مشاركة التطبيق عبر:</string>
+    <string name="share_app_subject">تطبيق لينكي</string>
+    <string name="share_app_message">إزيك!\nجرب تطبيق \"لينكي\"، بينزل فيديوهات يوتيوب MP4 أو MP3 عشان تشغلها من غير نت.\n\nحمله مباشرة من هنا (APK):\n%1$s\n\n💡 لو مش عارف تثبته:\n1️⃣ دوس على اللينك واستنى التحميل يخلص.\n2️⃣ افتح الملف، ولو ظهرلك تنبيه \"مصادر غير معروفة\" وافق عليه من الإعدادات.\n3️⃣ دوس \"تثبيت\" واستمتع!</string>
+    <string name="dialog_low_battery_title">البطارية ضعيفة جداً</string>
+    <string name="dialog_low_battery_message">البطارية أقل من 10%. عشان الموبايل ما يفصلش فجأة، التحميل اتوقف لحد ما تحطه على الشاحن.</string>
+    <string name="notif_dialog_title">تفعيل الإشعارات</string>
+    <string name="notif_dialog_message">وافق على الإشعارات عشان تتابع التحديثات وحالة التحميل أول بأول.</string>
+    <string name="btn_agree">سماح</string>
+    <string name="btn_not_now">مش دلوقتي</string>
+    <string name="error_playlist_not_supported">قوايم التشغيل مش مدعومة، حط لينك فيديو واحد بس</string>
+    <string name="processing_file_indeterminate">بنجهز…</string>
+    <!-- Settings Dialog (When permanently denied) -->
+    <string name="settings_dialog_title">تشغيل الإشعارات من الإعدادات</string>
+    <string name="settings_dialog_message">أنت رفضت الإشعارات قبل كده. تقدر تشغلها بنفسك من إعدادات الموبايل عشان يوصلك كل التحديثات.</string>
+    <string name="btn_open_settings">روح للإعدادات</string>
+    <string name="clear_link">امسح اللينك</string>
+    <string name="share_busy">Linky مشغول دلوقتي. شارك الرابط تاني لما يخلص.</string>
+    <string name="paste_link">حط اللينك</string>
+    <string name="website">الموقع الإلكتروني</string>
+</resources>

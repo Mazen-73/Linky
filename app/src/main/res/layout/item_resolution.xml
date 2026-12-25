@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/resolutionCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="2dp"
+    android:checkable="true"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardBackgroundColor="@color/selector_resolution_card_bg"
+    app:cardCornerRadius="6dp"
+    app:cardElevation="0dp"
+    app:checkedIcon="@null"
+    app:strokeWidth="0dp">
+
+    <!-- Grouped list: first/last outer corners (20dp) are set at runtime via applyGroupedShape -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="56dp"
+        android:orientation="horizontal"
+        android:paddingHorizontal="18dp"
+        android:paddingVertical="12dp">
+
+        <!-- Quality name -->
+        <TextView
+            android:id="@+id/resolutionLabelText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:duplicateParentState="true"
+            android:fontFamily="@font/main"
+            android:textAlignment="viewStart"
+            android:textColor="@color/selector_resolution_text"
+            android:textDirection="locale"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            tools:text="1080p Full HD" />
+
+        <!-- File size -->
+        <TextView
+            android:id="@+id/resolutionSizeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:duplicateParentState="true"
+            android:fontFamily="@font/main"
+            android:textColor="@color/selector_resolution_text_secondary"
+            android:textDirection="ltr"
+            android:textSize="13sp"
+            tools:text="84.3 MB" />
+
+        <!-- Selection check -->
+        <ImageView
+            android:id="@+id/checkIcon"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_marginStart="12dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_check"
+            android:visibility="visible"
+            app:tint="@color/onPrimaryContainer" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

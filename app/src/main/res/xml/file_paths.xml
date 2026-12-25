@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- مجلدات الكاش (الداخلي والخارجي) -->
+    <cache-path name="cache" path="." />
+    <external-cache-path name="share_images" path="images/" />
+    <external-cache-path name="cache_external" path="." />
+
+    <!-- مجلدات الملفات (الداخلية والخارجية) -->
+    <files-path name="files" path="." />
+    <external-files-path name="files_external" path="." />
+
+    <!-- مجلد الـ Storage الخارجي العام -->
+    <external-path name="external" path="." />
+</paths>

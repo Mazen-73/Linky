@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Linky" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Explicit colors only — dynamic color is never applied -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/onPrimary</item>
+        <item name="colorPrimaryContainer">@color/primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/onPrimaryContainer</item>
+
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/onSecondary</item>
+        <item name="colorSecondaryContainer">@color/secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/onSecondaryContainer</item>
+
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/onTertiary</item>
+        <item name="colorTertiaryContainer">@color/tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/onTertiaryContainer</item>
+
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/onBackground</item>
+
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/onSurface</item>
+        <item name="colorSurfaceVariant">@color/surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/onSurfaceVariant</item>
+
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outlineVariant</item>
+
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/onError</item>
+        <item name="colorErrorContainer">@color/errorContainer</item>
+        <item name="colorOnErrorContainer">@color/onErrorContainer</item>
+
+        <item name="android:statusBarColor">@color/surface</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+
+        <item name="android:forceDarkAllowed" tools:targetApi="29">false</item>
+
+    </style>
+
+    <style name="ShapeAppearance.Linky.TextField" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <style name="Widget.Linky.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="shapeAppearance">@style/ShapeAppearance.Linky.TextField</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="endIconTint">@color/primary</item>
+        <item name="hintTextColor">@color/primary</item>
+        <item name="errorIconDrawable">@null</item>
+    </style>
+
+    <style name="AppBottomSheetDialogTheme" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/AppModalStyle</item>
+    </style>
+    <style name="AppModalStyle" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+    <style name="MyAlertDialogTheme" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/onSurface</item>
+        <item name="colorOnSurfaceVariant">@color/onSurfaceVariant</item>
+
+        <item name="colorPrimary">@color/primary</item>
+
+        <item name="shapeAppearanceOverlay">@style/MyAlertDialogShape</item>
+
+        <item name="materialAlertDialogTitleTextStyle">@style/MyDialogTitleStyle</item>
+        <item name="materialAlertDialogTitleIconStyle">@style/MyDialogTitleIconStyle</item>
+        <item name="materialAlertDialogTitlePanelStyle">@style/MyDialogTitlePanelStyle</item>
+
+        <item name="materialAlertDialogBodyTextStyle">@style/MyDialogBodyStyle</item>
+        <item name="textAppearanceBodyMedium">@style/MyDialogBodyStyle</item>
+        <item name="android:textAppearanceMedium">@style/MyDialogBodyStyle</item>
+
+        <item name="buttonBarPositiveButtonStyle">@style/MyDialogButtonStyle</item>
+        <item name="buttonBarNegativeButtonStyle">@style/MyDialogButtonStyle</item>
+        <item name="buttonBarNeutralButtonStyle">@style/MyDialogButtonStyle</item>
+    </style>
+
+    <style name="MyAlertDialogShape" parent="">
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="MyDialogTitleStyle" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:textColor">@color/onSurface</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">@font/main</item>
+        <item name="fontFamily">@font/main</item>
+        <item name="android:gravity">start</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+
+    <style name="MyDialogTitlePanelStyle" parent="MaterialAlertDialog.Material3.Title.Panel">
+        <item name="android:layoutDirection">locale</item>
+        <item name="android:gravity">start</item>
+    </style>
+
+    <style name="MyDialogTitleIconStyle" parent="MaterialAlertDialog.Material3.Title.Icon">
+        <item name="android:layout_marginStart">0dp</item>
+        <item name="android:layout_marginEnd">8dp</item>
+        <item name="iconTint">@color/primary</item>
+    </style>
+
+    <style name="MyDialogBodyStyle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/onSurfaceVariant</item>
+        <item name="android:fontFamily">@font/main</item>
+        <item name="fontFamily">@font/main</item>
+        <item name="android:gravity">start</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+
+    <style name="MyDialogButtonStyle" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:fontFamily">@font/main</item>
+        <item name="fontFamily">@font/main</item>
+    </style>
+    <style name="ShapeAppearance.Expressive.HeroCard" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">56dp</item>
+        <item name="cornerSizeTopRight">56dp</item>
+        <item name="cornerSizeBottomLeft">8dp</item>
+        <item name="cornerSizeBottomRight">8dp</item>
+    </style>
+
+    <!-- Thanks Card Shape (Asymmetric: Top-Start Sharp 4dp) -->
+    <style name="ShapeAppearance.Expressive.ThanksCard" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <!-- لدعم الـ RTL والـ LTR بشكل ديناميكي تم استخدام الـ Start والـ End -->
+        <item name="cornerSizeTopLeft">4dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">28dp</item>
+        <item name="cornerSizeBottomRight">28dp</item>
+    </style>
+
+    <!-- Dev Card Shape (Asymmetric: Bottom-Start Sharp 8dp) -->
+    <style name="ShapeAppearance.Expressive.DevCard" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">36dp</item>
+        <item name="cornerSizeTopRight">36dp</item>
+        <item name="cornerSizeBottomLeft">8dp</item>
+        <item name="cornerSizeBottomRight">36dp</item>
+    </style>
+
+    <!-- Footer Loading Blob Shape (Playful Organic Container) -->
+    <style name="ShapeAppearance.Expressive.BlobCard" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">8dp</item>
+        <item name="cornerSizeBottomLeft">8dp</item>
+        <item name="cornerSizeBottomRight">28dp</item>
+    </style>
+
+
+    <!-- ── Text Appearances (Typography) ────────────────────────────────── -->
+
+    <!-- Chip Text Appearance utilizing @font/main and Linky color palette -->
+    <style name="ChipTextAppearance.Main" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/main</item>
+        <item name="fontFamily">@font/main</item> <!-- للأمان على النسخ الأقدم من أندرويد -->
+        <item name="android:textStyle">bold</item>
+        <item name="android:textFontWeight">500</item>
+        <item name="android:textColor">@color/onSecondaryContainer</item>
+    </style>
+    <style name="ShapeAppearance.Linky.GroupTop" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">6dp</item>
+        <item name="cornerSizeBottomRight">6dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Linky.GroupMiddle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">6dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Linky.GroupBottom" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">6dp</item>
+        <item name="cornerSizeTopRight">6dp</item>
+        <item name="cornerSizeBottomLeft">28dp</item>
+        <item name="cornerSizeBottomRight">28dp</item>
+    </style>
+    <style name="Linky.Header" parent="">
+        <item name="android:fontFamily">@font/main</item>
+        <item name="android:textColor">@color/onBackground</item>
+        <item name="android:gravity">start</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textSize">36sp</item>
+        <item name="autoSizeTextType">uniform</item>
+        <item name="autoSizeMaxTextSize">36sp</item>
+        <item name="autoSizeMinTextSize">24sp</item>
+        <item name="autoSizeStepGranularity">1sp</item>
+    </style>
+</resources>

@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Linky</string>
+    <string name="ver">Version 1.0.0</string>
+    <string name="version">1.0.0</string>
+    <string name="a">Developed by</string>
+    <string name="b">Mazen</string>
+    <string name="thank">Thanks for using Linky!</string>
+    <string name="unknown">Unknown</string>
+    <string name="download_channel_name">Downloads</string>
+    <string name="download_channel_desc">Shows download progress</string>
+    <string name="downloading_notif_title">Downloading…</string>
+    <string name="download_done_notif_title">Download Complete</string>
+    <string name="download_done_notif_text">Tap to open Linky</string>
+    <string name="download_failed_notif_title">Download Failed</string>
+    <string name="download_failed_notif_text">Tap to retry</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="processing_file">Processing file %1$d%%</string>
+    <string name="home_subtitle">Paste a link below to download video or audio</string>
+    <string name="link_hint">Paste video link here</string>
+    <string name="btn_paste">Paste from Clipboard</string>
+    <string name="btn_fetch">Get Video</string>
+    <string name="fetching">Fetching video info…</string>
+    <string name="empty_clipboard">Clipboard is empty</string>
+    <string name="invalid_link">Please enter a valid link</string>
+    <string name="fetch_failed">Couldn\'t fetch this link. Check the URL and try again.</string>
+    <string name="fetch_failed_detailed">Couldn\'t fetch the video. Check your internet connection and the link.</string>
+    <string name="select_quality_first">Please choose a download quality first</string>
+    <string name="clipboard_empty_error">No link found in clipboard</string>
+    <string name="tab_mp4">MP4</string>
+    <string name="tab_mp3">MP3</string>
+    <string name="choose_resolution">Choose Resolution</string>
+    <string name="size_unknown">Size unknown</string>
+    <string name="resolution_placeholder">%1$sp</string>
+
+    <string name="btn_download">Download</string>
+    <string name="downloading">Downloading… %d%%</string>
+    <string name="download_done">Saved to Downloads</string>
+    <string name="download_failed">Download failed</string>
+    <string name="download_or_save_error">An error occurred while downloading or saving</string>
+    <string name="save_to_public_storage_failed">Failed to save file to public storage</string>
+
+    <string name="engine_not_ready">Just a moment… The engine is getting ready for the first time.</string>
+    <string name="engine_ready">Engine ready!</string>
+    <string name="engine_init_failed">Failed to initialize engine: %1$s</string>
+    <string name="engine_general_error">Engine error: %1$s</string>
+    <string name="error_empty_link">Please enter a link first</string>
+    <string name="error_invalid_link">Invalid link</string>
+    <string name="error_unsupported_platform">This platform isn\'t supported yet</string>
+    <string name="error_private_or_unavailable">This video is private or unavailable for download</string>
+    <string name="error_no_internet">No internet connection</string>
+    <string name="error_timeout">Connection timed out. Please try again.</string>
+    <string name="fetching_step_1">Checking link security and status…</string>
+    <string name="fetching_step_2">Connecting to video servers…</string>
+    <string name="fetching_step_3">Processing available formats and audio streams…</string>
+    <string name="fetching_step_4">Almost done… Preparing download options…</string>
+    <string name="fetching_step_slow_network">Connection seems slow. This might take longer than usual, but we\'re still trying…</string>
+    <string name="fetching_please_wait">Loading, please wait…</string>
+
+    <string name="downloads_empty_title">No Downloads Yet</string>
+    <string name="downloads_empty_subtitle">Downloaded files will appear here</string>
+    <string name="open_with">Open With</string>
+    <string name="cant_open_file">No compatible app found to open this file</string>
+    <string name="file_not_found">File not found</string>
+    <string name="action_title_options">File Options</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+
+    <string name="rename">Rename</string>
+    <string name="rename_file">Rename File</string>
+    <string name="dialog_rename_title">Rename File</string>
+    <string name="dialog_rename_hint">Enter new name</string>
+    <string name="toast_rename_success">File renamed successfully</string>
+    <string name="toast_rename_failed">Failed to rename file</string>
+    <string name="rename_success">File renamed successfully</string>
+    <string name="rename_failed">Failed to rename file</string>
+
+    <string name="delete">Delete</string>
+    <string name="delete_file">Delete File</string>
+    <string name="dialog_delete_title">Delete File</string>
+    <string name="dialog_delete_message">Are you sure you want to permanently delete \"%1$s\"?</string>
+    <string name="delete_confirm_msg">Are you sure you want to permanently delete \"%1$s\"?</string>
+    <string name="toast_delete_success">File deleted successfully</string>
+    <string name="toast_delete_failed">Failed to delete file</string>
+    <string name="delete_success">File deleted successfully</string>
+    <string name="delete_failed">Failed to delete file</string>
+
+    <string name="dialog_save">Save</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="btn_ok">OK</string>
+
+    <string name="settings">Settings</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_coming_soon">Settings — Coming soon</string>
+
+    <string name="app_language">App Language</string>
+    <string name="app_language_desk">Arabic or English</string>
+    <string name="lang_title">Language</string>
+    <string name="lang_system">System Default</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">English</string>
+
+    <string name="theme_title">Theme</string>
+    <string name="theme_desc">Light, Dark, or System Default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System Default</string>
+    <string name="theme_toast_success">Theme updated to: %s</string>
+
+    <string name="edit_name_desc">Tap to edit your name</string>
+    <string name="hint_memo">Add description (optional)</string>
+    <string name="all_transactions">All Transactions</string>
+    <string name="all">All</string>
+    <string name="reset">Reset Data</string>
+    <string name="reset_desc">Are you sure? This will permanently delete all your data.</string>
+    <string name="reset_dialog_title">Clear Data</string>
+    <string name="reset_dialog_message">Are you sure you want to clear all your data and history? This cannot be undone.</string>
+    <string name="reset_confirm">Yes, Clear</string>
+    <string name="reset_cancel">Cancel</string>
+    <string name="reset_success">Data erased successfully</string>
+    <string name="description1">Your videos, anytime!</string>
+    <string name="description2">Linky is the simplest way to save YouTube videos. Paste a link, tap download, and your video is ready on your device to watch anytime, even offline. Fast, lightweight and wrapped in a clean Material 3 Expressive interface.</string>
+
+    <string name="feedback_title">Contact Us</string>
+    <string name="feedback_desc">Report an issue or suggest a feature</string>
+    <string name="feedback_hint">Type your message here…</string>
+    <string name="feedback_empty_error">Please enter your message first</string>
+    <string name="feedback_btn_send">Send Email</string>
+    <string name="feedback_email_subject">Linky App - User Feedback</string>
+    <string name="feedback_default_user">Default User</string>
+    <string name="feedback_app_version_unknown">Unknown</string>
+    <string name="feedback_no_email_app">No email app installed on this device</string>
+    <string name="tip">Write your message or suggestion here…</string>
+    <string name="err">Please write your message first.</string>
+    <string name="report">Linky App - User Report</string>
+
+    <string name="about_title">About App</string>
+    <string name="about_desc">Version and developer info</string>
+    <string name="share_title">Share App</string>
+    <string name="share_desc">Send Linky to your friends</string>
+    <string name="share_subject">Linky App</string>
+    <string name="share_error">Something went wrong</string>
+    <string name="share_messageset">Hello,\nI recommend Linky, a great app for downloading video and audio with a modern, elegant design.\nYou can download it here:\n%1$s</string>
+    <string name="share_message"><![CDATA[
+Hello,
+I recommend the "Linky" app 🔗—an intuitive and beautifully designed downloader.
+
+Click the link below for a direct APK download:
+%1$s
+
+💡 How to install:
+1️⃣ Tap the link and wait for the download to complete.
+2️⃣ Open the downloaded file. If an "Unknown sources" prompt appears, allow it in Settings.
+3️⃣ Tap "Install" and enjoy!
+    ]]></string>
+
+    <string name="update_title">Updates</string>
+    <string name="update_desc">Check for new versions</string>
+    <string name="initial_status">Tap the button to check for updates</string>
+    <string name="check_for_updates">Check for Updates</string>
+    <string name="update_now">Update Now</string>
+    <string name="searching">Checking…</string>
+    <string name="new_update_found">New update available!</string>
+    <string name="no_update">You are using the latest version!</string>
+    <string name="failed_connection">Connection failed</string>
+    <string name="failed_download">Download failed</string>
+    <string name="downloading_update">Downloading…</string>
+    <string name="clear_link">Clear link</string>
+    <string name="paste_link">Paste link</string>
+    <string name="download_progress_format">Downloaded %1$.1f of %2$.1f MB</string>
+    <string name="download_speed_format">Speed: %1$.1f KB/s - ETA: %2$.0fs</string>
+    <string name="status_download_complete">Download complete!</string>
+    <string name="error_corrupted_file">Error: Corrupted file</string>
+    <string name="toast_background_download">Downloading update in the background. Please keep the app open.</string>
+    <string name="website">Website</string>
+    <string name="dialog_warning_title">Warning</string>
+    <string name="dialog_warning_message">An update is downloading. If you exit now, the download will stop. Are you sure?</string>
+    <string name="btn_exit">Exit</string>
+    <string name="btn_continue">Continue</string>
+    <string name="dialog_error_storage_title">Insufficient Storage</string>
+    <string name="dialog_error_storage_message">Please free up space (at least 50 MB) to update the app.</string>
+    <string name="dialog_error_battery_title">Low Battery</string>
+    <string name="dialog_error_battery_message">Please connect your charger to ensure a smooth update process.</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="send">Send via email</string>
+    <string name="label_installed">INSTALLED</string>
+    <string name="label_current">Current</string>
+    <string name="label_latest">LATEST</string>
+    <string name="label_fetching">Fetching…</string>
+    <string name="label_size">SIZE</string>
+    <string name="label_up_to_date">Up to date</string>
+    <string name="label_available">Available</string>
+    <integer name="arrow_rotation">180</integer>
+    <integer name="arrow_rotationb">0</integer>
+    <string name="mb">MB</string>
+
+    <!-- Status Messages -->
+
+    <string name="status_initial">Tap the button below to check for new updates</string>
+
+    <string name="status_loading">Checking for updates, please wait…</string>
+
+    <string name="status_update_available">A new update is ready! Update now to enjoy the latest features.</string>
+
+    <string name="status_up_to_date">Your app is up to date.</string>
+
+    <string name="status_download_failed">A problem occurred while checking for updates. Please try again.</string>
+
+    <string name="status_downloading_progress">Updating from version %1$s to version %2$s…</string>
+
+    <string name="status_download_success">Download complete! Preparing to install…</string>
+
+    <!-- Buttons -->
+
+    <string name="btn_check_for_updates">Check for Updates</string>
+
+    <string name="btn_download_update">Download Update</string>
+
+    <!-- Download Progress Details -->
+
+    <string name="download_progress_details">Downloaded %1$s MB of %2$s MB • Speed: %3$s KB/s • Remaining: %4$s s</string>
+
+    <!-- Toast Message -->
+
+    <string name="toast_background_download_warning">The update is downloading in the background. Please do not close the app.</string>
+
+    <!-- Error/Validation Strings -->
+
+    <string name="error_download_failed_details">Please check your network stability and try again.</string>
+
+    <string name="error_connection_lost_title">Internet Connection Lost</string>
+
+    <string name="error_connection_lost_details">Your connection dropped during download. Reconnect and try again.</string>
+
+    <string name="error_file_corrupted">This file appears to be corrupted.</string>
+
+    <string name="error_no_space_title">Storage Full</string>
+
+    <string name="error_no_space_message">Please free up at least 50 MB to download the update.</string>
+
+    <string name="error_low_battery_title">Battery Low</string>
+
+    <string name="error_low_battery_message">Connect your charger to ensure the update downloads without interruption.</string>
+
+    <!-- Dialog Strings -->
+
+    <string name="dialog_ok">OK</string>
+
+    <string name="dialog_exit_title">Cancel Download?</string>
+
+    <string name="dialog_exit_message">Exiting now will cancel the download. Are you sure?</string>
+
+    <string name="dialog_exit_positive">Exit</string>
+
+
+    <string name="dialog_data_warning_title">Data Alert</string>
+
+    <string name="dialog_data_warning_message">You are on mobile data. Downloading this file may consume your cellular data allowance. Continue?</string>
+
+    <string name="dialog_data_warning_positive">Continue</string>
+    <string name="dialog_exit_negative">Wait</string>
+    <string name="dialog_data_warning_negative">Cancel</string>
+    <string name="error_cant_open_link">Could not open link</string>
+    <string name="no_internet_error">No internet connection. Cannot fetch video.</string>
+    <string name="no_internet_warning">Please check your internet connection to open links.</string>
+    <string name="internet_restored">Internet connection restored!</string>
+    <string name="dialog_no_internet_title">No Internet Connection</string>
+    <string name="dialog_no_internet_message">Home features are unavailable offline. Go to Downloads to watch your saved videos.</string>
+    <string name="go_to_downloads">Go to Downloads</string>
+    <string name="youtube_only_error">Only YouTube links are supported!</string>
+    <string name="went_offline_message">You are offline. Loading paused—it will resume automatically when you\'re back online.</string>
+    <string name="back_online_message">You\'re back online! You can try fetching your link again.</string>
+    <string name="went_offline_loading_text">You\'re offline! Loading will resume when connection is restored…</string>
+    <string name="fetching_went_offline">You\'re offline! Process will resume once internet is back…</string>
+    <string name="fetching_resuming_waiting">Reconnecting… Please wait…</string>
+    <string name="dialog_mobile_data_title">Mobile Data Warning</string>
+    <string name="dialog_mobile_data_message">You switched to mobile data. Would you like to continue downloading using cellular data?</string>
+    <string name="continue_download">Continue</string>
+    <string name="cancel_download">Cancel</string>
+    <string name="share_via">Share app via:</string>
+    <string name="share_app_subject">Linky App</string>
+    <string name="processing_file_indeterminate">Processing…</string>
+    <string name="share_app_message">Hi!\nI recommend the \"Linky\" app, an amazing app for downloading YouTube videos to watch offline in MP4 and MP3 formats.\n\nClick this link for direct download (APK):\n%1$s\n\n💡 If you don\'t know how to install it, follow these simple steps:\n1️⃣ Click the link above and wait for the download to finish.\n2️⃣ Open the downloaded file, and if you see an \"Install from unknown sources\" prompt, go to settings and allow it.\n3️⃣ Tap \"Install\" and enjoy the app!</string>
+    <string name="dialog_no_space_title">Insufficient Storage</string>
+    <string name="dialog_no_space_message">Not enough free space on your device. Please free up space and try again.</string>
+    <string name="notif_dialog_title">Allow Notifications</string>
+    <string name="notif_dialog_message">Please enable notifications to stay updated with your download status and alerts.</string>
+    <string name="btn_agree">Allow</string>
+    <string name="btn_not_now">Not Now</string>
+    <string name="error_playlist_not_supported">Playlists aren\'t supported. Paste a single video link.</string>
+    <!-- Settings Dialog (When permanently denied) -->
+    <string name="settings_dialog_title">Enable Notifications</string>
+    <string name="settings_dialog_message">Notifications are disabled. Please enable them from your app settings to stay updated.</string>
+    <string name="btn_open_settings">Open Settings</string>
+    <string name="share_busy">Linky is busy. Share the link again when it finishes.</string>
+    <string name="dialog_low_battery_title">Low Battery Warning</string>
+    <string name="dialog_low_battery_message">Your battery is below 10%. Downloads are paused until you connect a charger to prevent unexpected shutdown.</string>
+</resources>

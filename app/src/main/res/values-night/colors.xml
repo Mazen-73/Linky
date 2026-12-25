@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===== Linky Material 3 Expressive palette — DARK =====
+         Same tonal recipe as the green reference: tinted neutrals, soft analogous secondary,
+         muted warm tertiary — all built from the Linky maroon hue. -->
+
+    <!-- Primary -->
+    <color name="primary">#FFB2BE</color>
+    <color name="onPrimary">#620C27</color>
+    <color name="primaryContainer">#80253D</color>
+    <color name="onPrimaryContainer">#FFD9DE</color>
+
+    <!-- Secondary -->
+    <color name="secondary">#E5BDC1</color>
+    <color name="onSecondary">#43292D</color>
+    <color name="secondaryContainer">#5C3F43</color>
+    <color name="onSecondaryContainer">#FFD9DD</color>
+
+    <!-- Tertiary -->
+    <color name="tertiary">#ECBE8A</color>
+    <color name="onTertiary">#462A03</color>
+    <color name="tertiaryContainer">#604017</color>
+    <color name="onTertiaryContainer">#FFDDB8</color>
+
+    <!-- Background / Surface -->
+    <color name="background">#191112</color>
+    <color name="onBackground">#F0DEE0</color>
+    <color name="surface">#191112</color>
+    <color name="onSurface">#F0DEE0</color>
+    <color name="surfaceVariant">#524345</color>
+    <color name="onSurfaceVariant">#D6C2C3</color>
+
+    <!-- Surface containers -->
+    <color name="surfaceContainerLowest">#140C0D</color>
+    <color name="surfaceContainerLow">#22191A</color>
+    <color name="surfaceContainer">#261D1E</color>
+    <color name="surfaceContainerHigh">#312829</color>
+    <color name="surfaceContainerHighest">#3C3233</color>
+
+    <!-- Outline -->
+    <color name="outline">#9F8C8E</color>
+    <color name="outlineVariant">#524345</color>
+
+    <!-- Error -->
+    <color name="error">#FFB4AB</color>
+    <color name="onError">#690005</color>
+    <color name="errorContainer">#93000A</color>
+    <color name="onErrorContainer">#FFDAD6</color>
+
+    <!-- Misc -->
+    <color name="iconUnselected">#9F8C8E</color>
+    <color name="cardStroke">#524345</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+</resources>

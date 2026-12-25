@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===== Linky Material 3 Expressive palette — LIGHT =====
+         Built as the mirror of the dark palette: same maroon hue, the dark theme's
+         "on container" colours become the light containers, tinted neutrals, soft analogous
+         secondary, muted warm tertiary. -->
+
+    <!-- Primary -->
+    <color name="primary">#932F48</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="primaryContainer">#FFD9DE</color>
+    <color name="onPrimaryContainer">#4B051C</color>
+
+    <!-- Secondary -->
+    <color name="secondary">#744F53</color>
+    <color name="onSecondary">#FFFFFF</color>
+    <color name="secondaryContainer">#FFD9DD</color>
+    <color name="onSecondaryContainer">#3A2024</color>
+
+    <!-- Tertiary -->
+    <color name="tertiary">#7F5B30</color>
+    <color name="onTertiary">#FFFFFF</color>
+    <color name="tertiaryContainer">#FFDDB8</color>
+    <color name="onTertiaryContainer">#3E2503</color>
+
+    <!-- Background / Surface -->
+    <color name="background">#FEF8F9</color>
+    <color name="onBackground">#22191A</color>
+    <color name="surface">#FEF8F9</color>
+    <color name="onSurface">#22191A</color>
+    <color name="surfaceVariant">#F0E0E2</color>
+    <color name="onSurfaceVariant">#524345</color>
+
+    <!-- Surface containers -->
+    <color name="surfaceContainerLowest">#FFFFFF</color>
+    <color name="surfaceContainerLow">#FCF2F4</color>
+    <color name="surfaceContainer">#F8EDEE</color>
+    <color name="surfaceContainerHigh">#F3E6E7</color>
+    <color name="surfaceContainerHighest">#EDDFE1</color>
+
+    <!-- Outline -->
+    <color name="outline">#948083</color>
+    <color name="outlineVariant">#DECCCE</color>
+
+    <!-- Error -->
+    <color name="error">#BA1A1A</color>
+    <color name="onError">#FFFFFF</color>
+    <color name="errorContainer">#FFDAD6</color>
+    <color name="onErrorContainer">#93000A</color>
+
+    <!-- Misc -->
+    <color name="iconUnselected">#948083</color>
+    <color name="cardStroke">#DECCCE</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+</resources>
