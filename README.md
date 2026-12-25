@@ -7,8 +7,6 @@
 <p align="center"><b>Paste or share a link, pick a quality, download.</b></p>
 <p align="center">A simple and modern YouTube downloader for Android, built with Material 3 Expressive.</p>
 
-> [!WARNING]
-> 🚧 **Under construction.** Linky is still being tested and uploaded. Please wait for the official release before downloading.
 <p align="center">
   <img src="images/banner.png" alt="Linky Feature Graphic" width="100%">
 </p>
@@ -17,9 +15,9 @@
   <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Android/android2.svg" alt="Android">&nbsp;&nbsp;
   <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/AndroidStudio/androidstudio2.svg" alt="Android Studio">&nbsp;&nbsp;
   <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Kotlin/kotlin2.svg" alt="Kotlin">&nbsp;&nbsp;
-<a href="https://github.com/Mazen-73/Linky/stargazers">
-  <img src="https://m3-markdown-badges.vercel.app/stars/1/1/Mazen-73/Linky" alt="GitHub Stars">
-</a>
+  <a href="https://github.com/Mazen-73/Linky/stargazers">
+    <img src="https://m3-markdown-badges.vercel.app/stars/1/1/Mazen-73/Linky" alt="GitHub Stars">
+  </a>
 </p>
 
 <p align="center">
@@ -74,6 +72,11 @@ If you find Linky useful, please consider starring the repository.
 
 Found a bug or have an idea for a feature? I'd love to hear from you. Get in touch by email at
 <a href="mailto:mazen.73.contact@gmail.com">mazen.73.contact@gmail.com</a>.
+
+## License
+
+Linky is licensed under the [GNU General Public License v3.0](LICENSE).
+It uses youtubedl-android, yt-dlp and FFmpeg.
 
 ---
 
