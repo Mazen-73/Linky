@@ -7,6 +7,8 @@
 <p align="center"><b>Paste or share a link, pick a quality, download.</b></p>
 <p align="center">A simple and modern YouTube downloader for Android, built with Material 3 Expressive.</p>
 
+> [!WARNING]
+> 🚧 **Under construction.** Linky is still being tested and uploaded. Please wait for the official release before downloading.
 <p align="center">
   <img src="images/banner.png" alt="Linky Feature Graphic" width="100%">
 </p>
